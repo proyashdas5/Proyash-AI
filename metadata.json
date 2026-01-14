@@ -1,0 +1,7 @@
+{
+  "name": "Proyash AI",
+  "description": "A web-based voice assistant powered by Gemini Live API, capable of real-time conversation and executing browser commands like checking battery and opening websites.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
